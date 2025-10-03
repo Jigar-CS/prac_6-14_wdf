@@ -1,0 +1,4 @@
+{"firstName":"max","lastName":"ver","email":"temp@gmail.com","phone":"0987654321","password":"$2y$10$38j20d8iIgBehUcMM4LmXOOYKWWLADCyxsIXKq5G7hyJpsWcf.evG","registrationDate":"2025-09-23 13:50:02","id":"68d2a58aa295b"}
+{"firstName":"jigar","lastName":"sakhia","email":"24cs090@charusat.edu.in","phone":"8320744800","password":"$2y$10$IGMOYSmd4Xh2PNyvxa0TxeAr5N55PWjjf9pxURwF0gujaSiDFzQOS","registrationDate":"2025-10-02 10:59:29","id":"68de3ef190e22"}
+{"firstName":"abc","lastName":"pqr","email":"abc@gmail.com","phone":"123456789","password":"$2y$10$Z1ke3xorz3Dmw31Z5n4Q8OSCTmGVWIVqktduCIif5QrCX.GToIcfO","registrationDate":"2025-10-02 11:02:25","id":"68de3fa1e8d1e"}
+{"firstName":"ffff","lastName":"gggg","email":"ffff@gmail.com","phone":"0987654321","password":"$2y$10$TvObTATcVSALfyEKrShkEuTfrTE.FC6N\/kRNmQXaxZp.wSvXFU0ca","registrationDate":"2025-10-02 11:03:39","id":"68de3feb5b31d"}
